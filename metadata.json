@@ -1,0 +1,8 @@
+
+{
+  "name": "FactoryGuard - Request Out-of-Factory",
+  "description": "A comprehensive system for factory employees to request off-site permission, featuring multi-level approvals, admin management, and Line Notify integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
